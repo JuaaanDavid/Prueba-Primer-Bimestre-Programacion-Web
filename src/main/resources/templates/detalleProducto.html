@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Gestión de Productos</title>
+</head>
+<body>
+	<h2>Información del Producto</h2>
+    <hr>
+    <p><span class="label">ID:</span> <span th:text="${item.id}"></span></p>
+    <p><span class="label">Nombre:</span> <span th:text="${item.nombre}"></span></p>
+    <p><span class="label">Categoria:</span> <span th:text="${item.categoria}"></span></p> 
+    <p><span class="label">Cantidad:</span> <span th:text="${item.cantidad}"></span></p>
+    <p><span class="label">Precio:</span> <span th:text="${item.precio}"></span></p>
+        
+</body>
+</html>
